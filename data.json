@@ -321,19 +321,33 @@
     "link": "https://mega.nz/file/SMdEFaTL#FJC-fufludlr9lcKsnyD6WfAa6gSpHblgNW67xNwAK0",
     "badge": "secondary"
   },
+  {
+    "category": "Apps",
+    "name": "DevExpress Universal Complete 19.2.3 Build 20191024",
+    "description": "DevExpress Universal Complete 19.2.3 Build 20191024",
+    "link": "https://mega.nz/file/uZsTCZqR#MmQMJ1OtpT8Yt4_1pMO81gVKoCDeUALNbJpfOD5kUmU",
+    "badge": "secondary"
+  },
 
   {
     "category": "Database",
-    "name": "SQL Express 2019",
+    "name": "SQL Express 2019 Express",
     "description": "Database SQL",
     "link": "https://mega.nz/file/rQcRARqB#X9jiQGWeefNQ4EIuC7PjoElFIlCs5-019RuWbyqgCHM",
     "badge": "info"
   },
   {
     "category": "Database",
-    "name": "SQL Express 2022",
+    "name": "SQL Express 2022 Express",
     "description": "Database SQL",
-    "link": "https://mega.nz/file/Gc0AgYzT#zNPhuZhng-uhfmlMA4ExUjP3cBborToDAQHUca3qAZ8",
+    "link": "https://go.microsoft.com/fwlink/?LinkID=2215160",
+    "badge": "info"
+  },
+  {
+    "category": "Database",
+    "name": "SQL Express 2022 Enterprise",
+    "description": "Database SQL",
+    "link": "https://mega.nz/file/idM0iRCb#sdQzFp6QGp0ntiOjYm1fZzD4nx5L6HZS1I7mjwHaeFA",
     "badge": "info"
   },
   {
@@ -370,6 +384,20 @@
     "name": "Visual Studio Code",
     "description": "Code Editor",
     "link": "https://code.visualstudio.com/download",
+    "badge": "warning"
+  },
+  {
+    "category": "Development",
+    "name": "Visual Studio 2019 Enterprise",
+    "description": "Code Editor",
+    "link": "https://mega.nz/file/PFEDADoL#zGPJ_K8KHcAyX_ETcLR5yQgMRE3aWR_Y6IQXfT0Rzws",
+    "badge": "warning"
+  },
+  {
+    "category": "Development",
+    "name": "Visual Studio 2026 Enterprise",
+    "description": "Code Editor",
+    "link": "https://visualstudio.microsoft.com/downloads/",
     "badge": "warning"
   },
   {
