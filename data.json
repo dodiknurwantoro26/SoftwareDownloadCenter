@@ -323,9 +323,16 @@
   },
   {
     "category": "Apps",
-    "name": "DevExpress Universal Complete 19.2.3 Build 20191024",
+    "name": "",
     "description": "DevExpress Universal Complete 19.2.3 Build 20191024",
     "link": "https://mega.nz/file/uZsTCZqR#MmQMJ1OtpT8Yt4_1pMO81gVKoCDeUALNbJpfOD5kUmU",
+    "badge": "secondary"
+  },
+  {
+    "category": "Apps",
+    "name": "SPICE,
+    "description": "The SPICE project aims to provide a complete open source solution for remote access to virtual machines in a seamless way so you can play videos, record audio, share usb devices and share folders without complications.",
+    "link": "https://www.spice-space.org/download.html",
     "badge": "secondary"
   },
 
